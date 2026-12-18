@@ -142,6 +142,20 @@
           }
         },
         {
+          "id": "kvill.mods:emotecraft-for-mc26-3-3-5-0-b-build-179:df7d8ca2f737",
+          "name": "emotecraft-for-MC26.3-3.5.0-b.build.179.jar",
+          "type": "FabricMod",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 2246411,
+            "MD5": "df7d8ca2f7375dbaee523bd3e086247e",
+            "path": "emotecraft-for-MC26.3-3.5.0-b.build.179.jar",
+            "url": "https://github.com/choonsam777/choonsam/releases/download/kvill-mods-2026-11-15/emotecraft-for-MC26.3-3.5.0-b.build.179.jar?v=df7d8ca2f7375dbaee523bd3e086247e"
+          }
+        },
+        {
           "id": "kvill.mods:fabric-api-0-165-0-26-3:8181fce1be2e",
           "name": "fabric-api-0.165.0+26.3.jar",
           "type": "FabricMod",
@@ -170,17 +184,17 @@
           }
         },
         {
-          "id": "kvill.mods:festive-inventory-1-0-80-kvillfishing-fabric26-3:b4748c43f73c",
-          "name": "festive-inventory-1.0.80-KvillFishing-Fabric26.3.jar",
+          "id": "kvill.mods:festive-inventory-1-0-99-returnscrollticket-fabric26-3:1b58ddca1b5f",
+          "name": "festive-inventory-1.0.99-ReturnScrollTicket-Fabric26.3.jar",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "size": 133715095,
-            "MD5": "b4748c43f73cbfaf6195ae89bced8e16",
-            "path": "festive-inventory-1.0.80-KvillFishing-Fabric26.3.jar",
-            "url": "https://github.com/choonsam777/choonsam/releases/download/kvill-mods-2026-11-15/festive-inventory-1.0.80-KvillFishing-Fabric26.3.jar?v=b4748c43f73cbfaf6195ae89bced8e16"
+            "size": 155345380,
+            "MD5": "1b58ddca1b5f00266d5b80b280b8c1db",
+            "path": "festive-inventory-1.0.99-ReturnScrollTicket-Fabric26.3.jar",
+            "url": "https://github.com/choonsam777/choonsam/releases/download/kvill-mods-2026-11-15/festive-inventory-1.0.99-ReturnScrollTicket-Fabric26.3.jar?v=1b58ddca1b5f00266d5b80b280b8c1db"
           }
         },
         {
@@ -254,6 +268,20 @@
           }
         },
         {
+          "id": "kvill.mods:kvill-phone-1-4-1-fabric26-3:546577f5e202",
+          "name": "kvill-phone-1.4.1-Fabric26.3.jar",
+          "type": "FabricMod",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 13496097,
+            "MD5": "546577f5e20211c6736e4e178285144e",
+            "path": "kvill-phone-1.4.1-Fabric26.3.jar",
+            "url": "https://github.com/choonsam777/choonsam/releases/download/kvill-mods-2026-11-15/kvill-phone-1.4.1-Fabric26.3.jar?v=546577f5e20211c6736e4e178285144e"
+          }
+        },
+        {
           "id": "kvill.mods:kvillbgm-fabric-26-3-1-0-11-sliderpositionfix_test:8346a57f7d54",
           "name": "KvillBGM-Fabric-26.3-1.0.11-SliderPositionFix_TEST.jar",
           "type": "FabricMod",
@@ -265,6 +293,34 @@
             "MD5": "8346a57f7d5478e1de8ed607d275d379",
             "path": "KvillBGM-Fabric-26.3-1.0.11-SliderPositionFix_TEST.jar",
             "url": "https://github.com/choonsam777/choonsam/releases/download/kvill-mods-2026-11-15/KvillBGM-Fabric-26.3-1.0.11-SliderPositionFix_TEST.jar?v=8346a57f7d5478e1de8ed607d275d379"
+          }
+        },
+        {
+          "id": "kvill.mods:kvillraid-fabric26-3-1-0-4:908cd888101a",
+          "name": "KvillRaid-Fabric26.3-1.0.4.jar",
+          "type": "FabricMod",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 24182008,
+            "MD5": "908cd888101ae70879091d4560b46862",
+            "path": "KvillRaid-Fabric26.3-1.0.4.jar",
+            "url": "https://github.com/choonsam777/choonsam/releases/download/kvill-mods-2026-11-15/KvillRaid-Fabric26.3-1.0.4.jar?v=908cd888101ae70879091d4560b46862"
+          }
+        },
+        {
+          "id": "kvill.mods:kvillwintervfxtest-fabric26-3-1-5-8:84396e87c679",
+          "name": "KvillWinterVfxTest-Fabric26.3-1.5.8.jar",
+          "type": "FabricMod",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 113845881,
+            "MD5": "84396e87c67997dddb71cdaff86dd9b1",
+            "path": "KvillWinterVfxTest-Fabric26.3-1.5.8.jar",
+            "url": "https://github.com/choonsam777/choonsam/releases/download/kvill-mods-2026-11-15/KvillWinterVfxTest-Fabric26.3-1.5.8.jar?v=84396e87c67997dddb71cdaff86dd9b1"
           }
         },
         {
@@ -296,17 +352,31 @@
           }
         },
         {
-          "id": "kvill.mods:nickname-npc-client-1-0-14-npcshopui-fabric26-3:34898c32bf6e",
-          "name": "nickname-npc-client-1.0.14-NpcShopUI-Fabric26.3.jar",
+          "id": "kvill.mods:nickname-npc-client-1-0-17-pastelbillcoin-fabric26-3:06c14967767e",
+          "name": "nickname-npc-client-1.0.17-PastelBillcoin-Fabric26.3.jar",
           "type": "FabricMod",
           "required": {
             "value": true
           },
           "artifact": {
-            "size": 31979199,
-            "MD5": "34898c32bf6ef98cc18476acc0bd8df9",
-            "path": "nickname-npc-client-1.0.14-NpcShopUI-Fabric26.3.jar",
-            "url": "https://github.com/choonsam777/choonsam/releases/download/kvill-mods-2026-11-15/nickname-npc-client-1.0.14-NpcShopUI-Fabric26.3.jar?v=34898c32bf6ef98cc18476acc0bd8df9"
+            "size": 41982314,
+            "MD5": "06c14967767ebd4b0eac96a399031511",
+            "path": "nickname-npc-client-1.0.17-PastelBillcoin-Fabric26.3.jar",
+            "url": "https://github.com/choonsam777/choonsam/releases/download/kvill-mods-2026-11-15/nickname-npc-client-1.0.17-PastelBillcoin-Fabric26.3.jar?v=06c14967767ebd4b0eac96a399031511"
+          }
+        },
+        {
+          "id": "kvill.mods:onlyup-assets-1-0-0-fabric26-3:961f5f78d428",
+          "name": "OnlyUp-Assets-1.0.0-Fabric26.3.jar",
+          "type": "FabricMod",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 72757,
+            "MD5": "961f5f78d428b9ae067b7755953dc84c",
+            "path": "OnlyUp-Assets-1.0.0-Fabric26.3.jar",
+            "url": "https://github.com/choonsam777/choonsam/releases/download/kvill-mods-2026-11-15/OnlyUp-Assets-1.0.0-Fabric26.3.jar?v=961f5f78d428b9ae067b7755953dc84c"
           }
         },
         {
@@ -321,6 +391,20 @@
             "MD5": "ca2d9a353e202ce5c11177fb4a7668b1",
             "path": "placeholder-api-3.2.0+26.3.jar",
             "url": "https://github.com/choonsam777/choonsam/releases/download/kvill-mods-2026-11-15/placeholder-api-3.2.0%2B26.3.jar?v=ca2d9a353e202ce5c11177fb4a7668b1"
+          }
+        },
+        {
+          "id": "kvill.mods:playeranimationlibmerged-1-2-9-mc-26-3:131306e03b48",
+          "name": "PlayerAnimationLibMerged-1.2.9+mc.26.3.jar",
+          "type": "FabricMod",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "size": 411384,
+            "MD5": "131306e03b484d6d994ee0f8ad9056ce",
+            "path": "PlayerAnimationLibMerged-1.2.9+mc.26.3.jar",
+            "url": "https://github.com/choonsam777/choonsam/releases/download/kvill-mods-2026-11-15/PlayerAnimationLibMerged-1.2.9%2Bmc.26.3.jar?v=131306e03b484d6d994ee0f8ad9056ce"
           }
         },
         {
